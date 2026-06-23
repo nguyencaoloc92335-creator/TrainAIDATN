@@ -1,0 +1,21 @@
+(yolo_env) PS E:\Data\AIPython\UltraTrainAI1\YOLO_Experiment> & e:\Data\AIPython\UltraTrainAI1\YOLO_Experiment\yolo_env\Scripts\python.exe e:/Data/AIPython/UltraTrainAI1/YOLO_Experiment/ultralytics/evaluate_test.py
+🏆 Trọng số: E:\Data\AIPython\UltraTrainAI1\YOLO_Experiment\YOLO_Train_Results\Train_CustomAI1_IoU_Aware_RTX5080_FinalData_300_100_x\weights\best.pt
+Ultralytics 8.4.68  Python-3.11.9 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 5080 Laptop GPU, 16303MiB)
+YOLOv8x-obb summary (fused): 131 layers, 76,825,737 parameters, 0 gradients, 297.8 GFLOPs
+val: Fast image access  (ping: 0.00.0 ms, read: 3279.01062.3 MB/s, size: 687.1 KB)
+val: Scanning E:\Data\AIPython\UltraTrainAI1\YOLO_Experiment\YOLO_Dataset_OBB\labels\test.cache... 288 images, 42 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 288/288  0.0s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 36/36 4.1it/s 8.8s
+                   all        288        391      0.989      0.927       0.93      0.861
+Speed: 0.1ms preprocess, 13.9ms inference, 0.0ms loss, 1.5ms postprocess per image
+Results saved to E:\Data\AIPython\UltraTrainAI1\YOLO_Experiment\YOLO_Train_Results\Train_CustomAI1_IoU_Aware_RTX5080_FinalData_300_100_x_TEST-2
+
+==================================================
+📊 KẾT QUẢ TRÊN TẬP TEST (chạm một lần)
+==================================================
+   mAP50-95 : 0.8606
+   mAP50    : 0.9305
+   mAP75    : 0.9092
+   Precision: 0.9891
+   Recall   : 0.9270
+
+⚠️ Đây là con số TEST để báo cáo. KHÔNG quay lại chỉnh model theo nó.
